@@ -9,4 +9,5 @@ The solution to this problem was to:
 1. Get some form of time stamp on each camera images
 2. Compare this time stamp with the system time when the images was captured
 
-I used this Digital Clock to get the time stamp  
+I used this Digital Clock to get the time stamp.
+
